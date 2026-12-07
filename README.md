@@ -5,12 +5,12 @@
 
 ## Connect with me:
 <div align="center">
-    <a target="_blank" href="mailto:ellieoconnor3114@gmail.com"><img src="https://img.shields.io/badge/-ellieoconnor3114@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-    <a href="https://linkedin.com/in/elizabethoconnor13" target="_blank"><img src="https://img.shields.io/badge/-Elizabeth%20O'Connor-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-    <a href="https://eoconnor.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=Safari&logoColor=white"/></a>
-    <a href="https://github.com/ellieoconnor" target="_blank"><img src="https://img.shields.io/badge/-ellieoconnor-181717?style=flat&logo=GitHub&logoColor=white"/></a>
-    <a href="https://docs.google.com/document/d/1-Wwi2Yh8jHw0YHMTf9kAlqi4CjFXuK7g/edit?usp=sharing&ouid=101710803808395236321&rtpof=true&sd=true" target="_blank"><img src="https://img.shields.io/badge/-Resume-4285F4?style=flat&logo=Google-Drive&logoColor=white"/></a>
-    <a href="https://bsky.app/profile/good-god-lemon.bsky.social" target="_blank"><img src="https://img.shields.io/badge/-@good--god--lemon-1185FE?style=flat&logo=Bluesky&logoColor=white"/></a>
+    <a href="mailto:ellieoconnor3114@gmail.com"><img src="assets/badges/email.svg" alt="Email: ellieoconnor3114@gmail.com"/></a>
+    <a href="https://linkedin.com/in/elizabethoconnor13" target="_blank"><img src="assets/badges/linkedin.svg" alt="LinkedIn: Elizabeth O'Connor"/></a>
+    <a href="https://eoconnor.netlify.app/" target="_blank"><img src="assets/badges/portfolio.svg" alt="Portfolio: eoconnor.netlify.app"/></a>
+    <a href="https://github.com/ellieoconnor" target="_blank"><img src="assets/badges/github.svg" alt="GitHub: ellieoconnor"/></a>
+    <a href="https://docs.google.com/document/d/1EOQJSjs5hKk0nvmJzizDpWHC45LVTg6QkoKEkqQUIb8/view" target="_blank"><img src="assets/badges/resume.svg" alt="Resume (view only)"/></a>
+    <a href="https://bsky.app/profile/good-god-lemon.bsky.social" target="_blank"><img src="assets/badges/bluesky.svg" alt="Bluesky: @good-god-lemon"/></a>
 </div>
 
 ## Skill Set:
