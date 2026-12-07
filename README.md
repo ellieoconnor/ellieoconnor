@@ -5,12 +5,12 @@
 
 ## Connect with me:
 <div align="center">
-    <a href="mailto:ellieoconnor3114@gmail.com"><img src="assets/badges/email.svg" alt="Email: ellieoconnor3114@gmail.com"/></a>
-    <a href="https://linkedin.com/in/elizabethoconnor13" target="_blank"><img src="assets/badges/linkedin.svg" alt="LinkedIn: Elizabeth O'Connor"/></a>
-    <a href="https://eoconnor.netlify.app/" target="_blank"><img src="assets/badges/portfolio.svg" alt="Portfolio: eoconnor.netlify.app"/></a>
-    <a href="https://github.com/ellieoconnor" target="_blank"><img src="assets/badges/github.svg" alt="GitHub: ellieoconnor"/></a>
-    <a href="https://docs.google.com/document/d/1EOQJSjs5hKk0nvmJzizDpWHC45LVTg6QkoKEkqQUIb8/view" target="_blank"><img src="assets/badges/resume.svg" alt="Resume (view only)"/></a>
-    <a href="https://bsky.app/profile/good-god-lemon.bsky.social" target="_blank"><img src="assets/badges/bluesky.svg" alt="Bluesky: @good-god-lemon"/></a>
+    <a href="mailto:ellieoconnor3114@gmail.com"><img src="email.svg" alt="Email: ellieoconnor3114@gmail.com"/></a>
+    <a href="https://linkedin.com/in/elizabethoconnor13" target="_blank"><img src="linkedin.svg" alt="LinkedIn: Elizabeth O'Connor"/></a>
+    <a href="https://eoconnor.netlify.app/" target="_blank"><img src="portfolio.svg" alt="Portfolio: eoconnor.netlify.app"/></a>
+    <a href="https://github.com/ellieoconnor" target="_blank"><img src="github.svg" alt="GitHub: ellieoconnor"/></a>
+    <a href="https://docs.google.com/document/d/1EOQJSjs5hKk0nvmJzizDpWHC45LVTg6QkoKEkqQUIb8/view" target="_blank"><img src="resume.svg" alt="Resume (view only)"/></a>
+    <a href="https://bsky.app/profile/good-god-lemon.bsky.social" target="_blank"><img src="bluesky.svg" alt="Bluesky: @good-god-lemon"/></a>
 </div>
 
 ## Skill Set:
